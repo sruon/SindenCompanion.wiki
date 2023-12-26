@@ -39,7 +39,7 @@ Release: Demo v0.4.0
 # PC
 ## Assault Cube (easy for testing)
 Release: v1.3.0.2
-```
+```yaml
         paths: 
           - ac_client.exe+0x0018AC00,0x364,0x4
         type: byte
@@ -52,7 +52,7 @@ Release: v1.3.0.2
 
 # Dolphin
 ## Ghost Squad (RGSE8P)
-```
+```yaml
       match:
         exe: "Dolphin.exe"
         title: "Ghost Squad"
